@@ -11,7 +11,7 @@ const floorOptions = ['G','G+1','G+2','G+3']
 
 async function getSheet(path: string) {
   try {
-    const file = await fetch(path, {cache:'force-cache',signal:AbortSignal.timeout(7500)})
+    const file = await fetch(path, {cache:'no-cache',signal:AbortSignal.timeout(7500)})
     if (file.ok && file.headers.get('content-type')?.includes('application/pdf')) {
       return URL.createObjectURL(await file.blob())
     }
