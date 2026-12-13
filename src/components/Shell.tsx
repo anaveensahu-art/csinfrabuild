@@ -99,11 +99,7 @@ export function Footer() {
         <div className="footer-contact">
           <Brand />
           <address><MapPin size={18} />{contact.address[lang]}</address>
-          <div className="flex flex-col gap-2.5">
-            {contact.phones.map(({ phone, display }) => (
-              <a key={phone} href={`tel:+${phone}`} className="call-link"><Phone size={17}/> {display}</a>
-            ))}
-          </div>
+          <a href={`tel:+${contact.phone}`} className="call-link"><Phone size={17}/> {contact.displayPhone}</a>
           <div className="flex gap-5 flex-wrap">
             <a href={whatsapp(inquiry[lang])} target="_blank" rel="noreferrer"><WhatsAppIcon size={17}/>WhatsApp</a>
             <a href={contact.instagram} target="_blank" rel="noreferrer"><Instagram size={17}/>Instagram</a>

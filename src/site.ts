@@ -32,12 +32,10 @@ function parsePhone(raw: string) {
   }
 }
 
-const primaryPhone = parsePhone(import.meta.env.VITE_OFFICE_PHONE || '919770933334')
-const secondaryPhone = parsePhone(import.meta.env.VITE_OFFICE_PHONE_2 || '917999157029')
+const primaryPhone = parsePhone(import.meta.env.VITE_OFFICE_PHONE || '919183830155')
 export const contact = {
   phone: primaryPhone.phone,
   displayPhone: primaryPhone.display,
-  phones: [primaryPhone, secondaryPhone],
   address: [import.meta.env.VITE_OFFICE_ADDRESS || 'Shop No-18, Stadium Complex, Rajnandgaon, Chhattisgarh', import.meta.env.VITE_OFFICE_ADDRESS_HI || import.meta.env.VITE_OFFICE_ADDRESS || 'शॉप नं. 18, स्टेडियम कॉम्प्लेक्स, राजनांदगांव, छत्तीसगढ़'],
   instagram: `https://www.instagram.com/${(import.meta.env.VITE_INSTAGRAM_HANDLE || 'csinfra.build').replace(/^@/, '')}/reels/`,
 }
