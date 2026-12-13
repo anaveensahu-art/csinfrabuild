@@ -73,13 +73,13 @@ export function Hero() {
       <div className="hero-copy">
         <p className="hero-badge"><span>{t('Civil Engineering','सिविल इंजीनियरिंग')}</span><b> • </b><span>{t('Architecture','आर्किटेक्चर')}</span><b> • </b><span>{t('Turnkey Construction','टर्नकी कंस्ट्रक्शन')}</span></p>
         {lang === 0 ? <>
-          <h1><span>From the First Line </span><span>on the Map to the </span><span>Keys in Your Hand<i>.</i></span></h1>
-          <p className="hero-translation" lang="hi">नक्शे की पहली रेखा से घर की चाबी तक।</p>
+          <h1><span>Your Vision. </span><span>Our Foundation<i>.</i></span></h1>
+          <p className="hero-translation" lang="hi">आपकी सोच, हमारी मजबूत नींव।</p>
         </> : <>
-          <h1><span>नक्शे की पहली </span><span>रेखा से घर की </span><span>चाबी तक<i>।</i></span></h1>
-          <p className="hero-translation" lang="en">From the First Line on the Map to the Keys in Your Hand.</p>
+          <h1><span>आपकी सोच, </span><span>हमारी मजबूत नींव<i>।</i></span></h1>
+          <p className="hero-translation" lang="en">Your Vision. Our Foundation.</p>
         </>}
-        <p className="hero-description">{t('Precision planning, Vastu-compliant 2D/3D designs, bank-approved estimates, and stage-by-stage supervised residential construction.', 'सटीक योजना, वास्तु-अनुकूल 2D/3D डिज़ाइन, बैंक-स्वीकृत अनुमान और हर चरण में इंजीनियर की निगरानी में घर का निर्माण।')}</p>
+        <p className="hero-description">{t('Thoughtful Planning, Smart Design, Transparent Costing & Reliable Construction – All Under One Roof.', 'सोच-समझकर योजना, स्मार्ट डिज़ाइन, पारदर्शी लागत और भरोसेमंद निर्माण – सब कुछ एक ही छत के नीचे।')}</p>
         <div className="hero-ctas flex items-center">
           <button className="btn primary" onClick={() => open({kind:'visit'})}>{t('Book a Site Visit', 'साइट विज़िट बुक करें')} <ArrowUpRight size={20}/></button>
           <a className="btn glass" href="#plot-lab"><Box size={20} strokeWidth={1.65} />{t('Try Interactive Plot Lab','इंटरैक्टिव प्लॉट लैब')}</a>

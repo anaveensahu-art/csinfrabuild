@@ -6,7 +6,7 @@ import { SectionTitle } from './UI'
 const directions = [['North','उत्तर'],['South','दक्षिण'],['East','पूर्व'],['West','पश्चिम']]
 const levels = ['G', 'G+1', 'G+2']
 const tiers = [['Standard', 'मानक'], ['Premium', 'प्रीमियम'], ['Luxury', 'लग्ज़री']]
-const rates = [[1750,2050],[2150,2550],[2800,3600]]
+const rates = [[850,1000],[1300,1600],[1800,2500]]
 const tabs = [
   { label: ['Interactive Plot Lab','इंटरैक्टिव प्लॉट लैब'], short: ['Plot Lab','प्लॉट लैब'], icon: DraftingCompass },
   { label: ['Cost & Area Estimator','लागत और क्षेत्र अनुमान'], short: ['Cost','लागत'], icon: Calculator },

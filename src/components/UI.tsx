@@ -3,10 +3,7 @@ import { useSite } from '../site'
 export function Brand() {
   const { t } = useSite()
   return <a href="#home" className="brand inline-flex items-center" title={t('CSInfra Build home', 'सीएसइन्फ्रा बिल्ड होम')}>
-    <svg className="brand-icon" viewBox="0 0 52 48" fill="currentColor" aria-hidden="true">
-      <path d="M1 46 22.5 3H30L8.4 46H1Zm12.7 0 14.9-29.7L44 46h-7.8l-7.5-15.1L21.2 46h-7.5ZM33.3 7.1 52 46h-4.1L31.1 11.6l2.2-4.5Z" />
-    </svg>
-    <span className="brand-text"><b>CSINFRA</b> <small>BUILD</small></span>
+    <img className="brand-logo" src="./media/logo.webp" alt="CSInfra Build" />
     <span className="sr-only">{t('Home', 'होम')}</span>
   </a>
 }
